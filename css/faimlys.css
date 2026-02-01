@@ -1,0 +1,58 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: system-ui;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+
+
+body{
+    background-color: rgb(249, 239, 226);
+}
+
+  
+
+
+
+/*nav-bar*/
+.co-1{
+    margin-top: 5px;
+    padding-top: 5px;
+    background-color: rgb(4, 56, 33);
+    border: 1px solid black;
+    border-bottom: none;
+}
+nav{
+    position: sticky;
+    top: 0;
+    z-index: 9999;
+}
+nav ul{
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 200px 40px;
+    background-color: rgb(4, 56, 22);
+    height: 30px;
+    padding-top: 12px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 7px;
+    border-bottom-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+nav ul li a{
+    color: rgb(249, 239, 226);
+    transition: 2s;
+}
+nav ul li a:hover{
+    text-decoration: underline;
+    transition: 2s;
+}
+nav ul li a i{
+    padding-right: 4px;
+}
